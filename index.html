@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Aqueduct · Water Delivery Mayhem</title>
+    <meta
+      name="description"
+      content="Haul a live load through mountain roads, tune your vehicle and deliver every last liter."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#091821" />
+    <link rel="icon" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preload" href="./vendor/display.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <canvas id="view" aria-label="Three-dimensional driving environment"></canvas>
+    <main id="ui"></main>
+    <div id="notice" role="status"></div>
+    <div id="loading">
+      <img alt="" src="./mark.svg" /><strong>AQUEDUCT</strong><span id="loadlabel">Preparing the valley</span
+      ><i></i>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
